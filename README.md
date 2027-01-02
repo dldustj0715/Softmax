@@ -10,7 +10,7 @@ This repository implements the backbone models and reliability measures presente
 
 ## Dataset
 
-This repository does not include the datasets. Please download them from their official sources and configure the corresponding dataset paths before running the experiments.
+This repository does not include the datasets. Please download them from their official sources.
 
 * **UCI-HAR** dataset is available at https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
 * **PAMAP2** dataset is available at https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring
